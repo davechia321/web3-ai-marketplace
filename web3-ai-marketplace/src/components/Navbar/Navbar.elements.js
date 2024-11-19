@@ -4,21 +4,21 @@ import { FaMagento } from 'react-icons/fa'
 import { Link } from 'react-router-dom'
 import { ConnectWallet } from '@thirdweb-dev/react';
 export const Nav = styled.nav`
-    background: #101522;
-    height: 80px;
+    height: 100px;
+    padding-left : 50px;
+    padding-right : 50px;
     display: flex;
     justify-content: center;
     align-items: center;
-    font-size: 1.2rem;
-    position: sticky;
+    font-size: 1.5rem;
+    position: absoulte;
     top: 0;
-    z-index: 10000;
 `
 
 export const NavbarContainer = styled(Container)`
     display: flex;
     justify-content: space-between;
-    height: 80px;
+    height: 100px;
 
     ${Container}
 `
@@ -28,20 +28,33 @@ export const NavLogo = styled(Link)`
     justify-self: flex-start;
     cursor: pointer;
     text-decoration: none;
-    font-size: 2rem;
     display: flex;
     align-items: center;
 `
+export const NavLogoImg = styled.img`
+    display: none;  
+    @media screen and (min-width: 1260px) {
+        padding-right: 0;
+        border: 0;
+        vertical-align: middle;
+        display: inline-block;
+    }
+`;
 
-export const NavIcon = styled(FaMagento)`
-    margin-right: 0.5rem;
-
-`
+export const NavLogoImg1 = styled.img`
+    display: none;  
+    @media screen and (max-width: 1260px) {
+        padding-right: 0;
+        border: 0;
+        vertical-align: middle;
+        display: inline-block;
+    }
+`;
 
 export const HamburgerIcon = styled.div`
     display: none;
 
-    @media screen and (max-width: 960px) {
+    @media screen and (max-width: 1260px) {
         display: block;
         position: absolute;
         top: 0;
@@ -59,7 +72,7 @@ export const NavMenu = styled.ul`
     text-align: center;
     
   
-    @media screen and (max-width: 960px) {
+    @media screen and (max-width: 1260px) {
         display: flex;
         flex-direction: column;
         width: 100%;
@@ -73,15 +86,11 @@ export const NavMenu = styled.ul`
     }
 `
 export const NavItem = styled.li`
-    height: 80px;
-    border-bottom: 2px solid transparent;
-    border-radius: 2px;
+    height: 100px;
     margin-right : 30px;
-
-    &:hover {
-        border-bottom: 2px solid #fff;
-    }
-    @media screen and (max-width: 960px) {
+    justify-content: center;
+    align-content : center;
+    @media screen and (max-width: 1260px) {
         width: 100%;
 
         &:hover {
@@ -92,7 +101,8 @@ export const NavItem = styled.li`
 `
 
 export const NavLinks = styled(Link)`
-    color: #fff;
+    color: black;
+    font-weight : bold;
     display: flex;
     align-items: center;
     text-decoration: none;
@@ -112,17 +122,6 @@ export const NavLinks = styled(Link)`
         }
     }
 `
-
-export const NavItemBtn = styled.li`
-  @media screen and (max-width: 960px) {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
-    height: 120px;
-  }
-`;
-
 export const NavBtnLink = styled(Link)`
   display: flex;
   justify-content: center;
@@ -136,14 +135,20 @@ export const NavBtnLink = styled(Link)`
 `;
 
 export const StyledWeb3Button = styled(ConnectWallet)`
-    background-color: #4b59f7 !important; /* Default background color */
+    background-color: #713FC0 !important; /* Default background color */
     color: white !important; /* Text color */
-    padding: 10px 20px; /* Padding */
+    padding-left : 20px !important;
+    padding-right : 20px !important;
     border: none; /* Remove border */
     border-radius: 50px !important; /* Rounded corners */
     transition: background-color 0.3s !important; /* Smooth transition */
+    height : 40% !important;
+    font-weight : bold !important;
+    font-size : 1.2rem !important;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3) !important;
 
     &:hover {
-        background-color: #1f4fc5 !important; /* Change background color on hover */
+        background-color: #200934 !important; /* Change background color on hover */
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4) !important;
     }
 `;

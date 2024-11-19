@@ -9,18 +9,18 @@ export default function SearchInput({value, onChange}) {
     <Paper
       component="form"
       className='!shadow-none w-[200px] sm:w-[300px] md:w-[400px] lg:w-[600px]'
-      sx={{ p: '2px 4px', display: 'flex', alignItems: 'center', height:'50%', backgroundColor : '#3047d0c2', marginRight:'50px', marginLeft:'50px'}}
+      sx={{borderRadius : '40px', display: 'flex', alignItems: 'center', alignSelf:'center',width:'25%', height:'40%', backgroundColor : 'white', marginLeft: '50px', marginRight : '50px'}}
     >
+      <IconButton type="button" sx={{color : 'gray'}} aria-label="search">
+        <SearchIcon />
+      </IconButton>
       <InputBase
-        sx={{ ml: 1, flex: 1, color : 'white'}}
-        placeholder="Search Contracts"
+        sx={{paddingRight:'10px', ml: 1, flex: 1, color : 'gray', fontSize : '15px'}}
+        placeholder="Search items, collections, creators.."
         value={value}
         onChange={onChange}
         inputProps={{ 'aria-label': 'Search Contract' }}
       />
-      <IconButton type="button" sx={{ p: '10px', color : 'white'}} aria-label="search">
-        <SearchIcon />
-      </IconButton>
     </Paper>
   );
 }

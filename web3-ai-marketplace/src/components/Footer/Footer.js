@@ -5,86 +5,49 @@ import {
   FaInstagram,
   FaYoutube,
   FaTwitter,
-  FaLinkedin
+  FaTelegram,
+  FaDiscord,
+  FaMedium
 } from 'react-icons/fa';
 import {
   FooterContainer,
-  FooterSubscription,
-  FooterSubText,
-  FooterSubHeading,
-  Form,
-  FormInput,
   FooterLinksContainer,
-  FooterLinksWrapper,
   FooterLinkItems,
   FooterLinkTitle,
   FooterLink,
   SocialMedia,
   SocialMediaWrap,
   SocialLogo,
-  SocialIcon,
   WebsiteRights,
   SocialIcons,
-  SocialIconLink
+  SocialIconLink,
+  FooterBottom
 } from './Footer.elements';
+import backImg from '../../images/footer.webp';
+import backImg2 from '../../images/footer2.webp';
+import Grid from '@mui/material/Grid2';
 
 function Footer() {
 
   const date = new Date();
 
   return (
-    <FooterContainer>
-      <FooterSubscription>
-        <FooterSubText>Let me know from you any time. </FooterSubText>
-        <Form>
-          <FormInput name='feedback' placeholder='Enter your feedback' />
-          <Button fontbig>Send</Button>
-        </Form>
-      </FooterSubscription>
-      <FooterLinksContainer>
-        <FooterLinksWrapper>
-          <FooterLinkItems>
-            <FooterLinkTitle>About Us</FooterLinkTitle>
-            <FooterLink to='/'>Testimonials</FooterLink>
-            <FooterLink to='/'>Careers</FooterLink>
-            <FooterLink to='/'>Investors</FooterLink>
-            <FooterLink to='/'>Terms of Service</FooterLink>
-          </FooterLinkItems>
-          <FooterLinkItems>
-            <FooterLinkTitle>Contact Us</FooterLinkTitle>
-            <FooterLink to='/'>Contact</FooterLink>
-            <FooterLink to='/'>Support</FooterLink>
-            <FooterLink to='/'>Destinations</FooterLink>
-            <FooterLink to='/'>Sponsorships</FooterLink>
-          </FooterLinkItems>
-        </FooterLinksWrapper>
-        <FooterLinksWrapper>
-          <FooterLinkItems>
-            <FooterLinkTitle>Videos</FooterLinkTitle>
-            <FooterLink to='/'>Submit Video</FooterLink>
-            <FooterLink to='/'>Ambassadors</FooterLink>
-            <FooterLink to='/'>Agency</FooterLink>
-            <FooterLink to='/'>Influencer</FooterLink>
-          </FooterLinkItems>
-          <FooterLinkItems>
-            <FooterLinkTitle>Social Media</FooterLinkTitle>
-            <FooterLink to='/'>Instagram</FooterLink>
-            <FooterLink to='/'>Facebook</FooterLink>
-            <FooterLink to='/'>Youtube</FooterLink>
-            <FooterLink to='/'>Twitter</FooterLink>
-          </FooterLinkItems>
-        </FooterLinksWrapper>
-      </FooterLinksContainer>
+    <>
+    <FooterContainer img = {backImg} img1 = {backImg2}>
       <SocialMedia>
         <SocialMediaWrap>
-          <SocialLogo to='/'>
-            <SocialIcon />
-            ULTRA
-          </SocialLogo>
-          <WebsiteRights>ULTRA © {date.getFullYear()} </WebsiteRights>
           <SocialIcons>
+          <SocialIconLink href='/' target='_blank' aria-label='Facebook'>
+              <FaMedium />
+            </SocialIconLink>
             <SocialIconLink href='/' target='_blank' aria-label='Facebook'>
               <FaFacebook />
+            </SocialIconLink>
+            <SocialIconLink href='/' target='_blank' aria-label='Telgram'>
+              <FaTelegram />
+            </SocialIconLink>
+            <SocialIconLink href='/' target='_blank' aria-label='Facebook'>
+              <FaDiscord />
             </SocialIconLink>
             <SocialIconLink href='/' target='_blank' aria-label='Instagram'>
               <FaInstagram />
@@ -95,13 +58,68 @@ function Footer() {
             <SocialIconLink href='/' target='_blank' aria-label='Twitter'>
               <FaTwitter />
             </SocialIconLink>
-            <SocialIconLink href='/' target='_blank' aria-label='LinkedIn'>
-              <FaLinkedin />
-            </SocialIconLink>
           </SocialIcons>
         </SocialMediaWrap>
       </SocialMedia>
+      
+      <Grid container spacing={{xs : 2, md: 3}}>
+          <Grid  size={{ xs: 12, sm: 12, md: 6, lg: 2, xl: 2 }}>
+            <FooterLinkItems>
+              <FooterLinkTitle>Layer1 / Layer0</FooterLinkTitle>
+              <FooterLink to='/'>Layer1</FooterLink>
+              <FooterLink to='/'>Layer0</FooterLink>
+              <FooterLink to='/'>Phron Coin</FooterLink>
+              <FooterLink to='/'>Ecosystem</FooterLink>
+              <FooterLink to='/'>Team</FooterLink>
+              <FooterLink to='/'>RoadMap</FooterLink>
+            </FooterLinkItems>
+            
+          </Grid>
+          <Grid size={{ xs: 12, sm: 12, md: 6, lg: 2, xl: 2}}>
+            <FooterLinkItems>
+              <FooterLinkTitle>Build</FooterLinkTitle>
+              <FooterLink to='/'>Github</FooterLink>
+              <FooterLink to='/'>Docs</FooterLink>
+            </FooterLinkItems>
+            
+          </Grid>
+          <Grid size={{ xs: 12, sm: 12, md: 6, lg: 2, xl: 2 }}>
+            <FooterLinkItems>
+              <FooterLinkTitle>Network</FooterLinkTitle>
+              <FooterLink to='/'>PhronScan</FooterLink>
+              <FooterLink to='/'>Telemetry</FooterLink>
+              <FooterLink to='/'>Become a Validator</FooterLink>
+            </FooterLinkItems>
+          </Grid>
+          <Grid size={{ xs: 12, sm: 12, md: 6, lg: 2, xl: 2 }}>
+            <FooterLinkItems>
+              <FooterLinkTitle>Community</FooterLinkTitle>
+              <FooterLink to='/'>News</FooterLink>
+              <FooterLink to='/'>Events</FooterLink>
+            </FooterLinkItems>
+          </Grid>
+          <Grid size={{ xs: 12, sm: 12, md: 6, lg: 2, xl: 2 }}>
+            <Button> Support </Button>
+          </Grid>
+      </Grid>
     </FooterContainer>
+      <FooterBottom>
+        <SocialLogo/>
+        <div style={{justifyItems : 'right'}}>
+        <div>
+          <WebsiteRights>Privacy policy | Cookie policy | Terms of service | DSAR(data removal)</WebsiteRights>
+          </div>
+          <div>
+          <WebsiteRights>{date.getFullYear()} © PhronAI All rights reserved </WebsiteRights>
+        </div>
+        </div>
+        
+        
+      </FooterBottom>
+     
+    </>
+    
+      
   );
 }
 

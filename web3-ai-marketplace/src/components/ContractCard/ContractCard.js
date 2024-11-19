@@ -6,10 +6,12 @@ import {
   ContractCardFeature,
   ContractCardName,
   ContractCardDescription,
-  Img
+  Img,
+  Span
 } from './ContractCard.elements';
-import { CardMedia, Rating } from '@mui/material';
+import { Avatar, CardMedia, Rating } from '@mui/material';
 import AIImage from '../../images/ai1.webp';
+import bitcoinAvatar from '../../images/bitcoin_avatar.webp';
 import useAIContract from '../../hooks/useAIContract';
 import { styledBigInt, styledString } from '../../utils';
 
@@ -24,17 +26,24 @@ const ContractCard = ({ data }) => {
       </ContractCardName>
       <Img src={AIImage} />
       <ContractCardDescription>
-        {isLoading ? "isLoading" : styledString(detail.description, 100)}
+        {isLoading ? "isLoading" : styledString(detail.description, 90)}
       </ContractCardDescription>
       <ContractCardFeatures>
         <ContractCardFeature>
           <Rating name="read-only" value={4} readOnly size='small' sx={{
+            '& .MuiRating-iconFilled': {
+              color: 'black', // Change hover star color
+            },
             '& .MuiRating-iconEmpty': {
-              color: 'orange', // Change hover star color
+              color: 'black', // Change hover star color
             },
           }} />
+          <span>{654}</span>
         </ContractCardFeature>
-        <ContractCardFeature>${styledBigInt(data.price)} per month</ContractCardFeature>
+        <ContractCardFeature>
+          <Avatar src={bitcoinAvatar} />
+          <Span>${styledBigInt(data.price)} ETH / month</Span>
+          </ContractCardFeature>
       </ContractCardFeatures>
     </ContractCardInfo>
   );

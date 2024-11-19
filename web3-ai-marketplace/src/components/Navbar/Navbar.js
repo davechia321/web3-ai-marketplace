@@ -3,20 +3,23 @@ import {
     Nav,
     NavbarContainer,
     NavLogo,
-    NavIcon,
+    NavLogoImg,
     HamburgerIcon,
     NavMenu,
     NavItem,
     NavLinks,
-    NavItemBtn,
     StyledWeb3Button,
+    NavLogoImg1,
 } from './Navbar.elements'
 import { FaTimes, FaBars } from 'react-icons/fa';
 import { IconContext } from 'react-icons/lib'
-import { Button } from '../../globalStyles';
 
 import SearchInput from '../Search';
 import useMarketplaceContract from '../../hooks/useMarketplaceContract';
+import { Button } from '../../globalStyles';
+
+const logo = require("../../images/logo.webp");
+const logo2 = require("../../images/logo2.webp");
 
 
 function Navbar() {
@@ -52,35 +55,30 @@ function Navbar() {
                 <Nav>
                     <NavbarContainer>
                         <NavLogo to='/'>
-                            <NavIcon />
-                            Title
+                            <NavLogoImg src={logo}/>
+                            <NavLogoImg1 src={logo2}/>
                         </NavLogo>
+                        <NavMenu onClick={handleClick} click={click} >
+                            <NavItem>
+                                <NavLinks to='/market' onClick={closeMobileMenu}>
+                                    Discover
+                                </NavLinks>
+                            </NavItem>
+                            <NavItem>
+                                <NavLinks to='/' onClick={closeMobileMenu}>
+                                    Learn
+                                </NavLinks>
+                            </NavItem>
+                        </NavMenu>
                         <HamburgerIcon onClick={handleClick}>
                             {click ? <FaTimes /> : <FaBars />}
                         </HamburgerIcon>
-                        <div style={{
-                            display: 'grid',
-                            placeItems: 'center' // Center both horizontally and vertically
-                        }}>
-                            <SearchInput value={searchQuery} onChange={(e) => { setSearchQuery(e.target.value) }} />
-                        </div>
+                        <SearchInput value={searchQuery} onChange={(e) => { setSearchQuery(e.target.value) }} />
                         <NavMenu onClick={handleClick} click={click} >
                             <NavItem>
-                                <NavLinks to='/' onClick={closeMobileMenu}>
-                                    Home
-                                </NavLinks>
+                                <Button>Contribute</Button>
                             </NavItem>
                             <NavItem>
-                                <NavLinks to='/market' onClick={closeMobileMenu}>
-                                    Market
-                                </NavLinks>
-                            </NavItem>
-                            <NavItem>
-                                <NavLinks to='/dashboard' onClick={closeMobileMenu}>
-                                    Dashboard
-                                </NavLinks>
-                            </NavItem>
-                            <NavItemBtn>
                                 {button ? (
                                     <StyledWeb3Button switchToActiveChain={true} >
                                         Connect Wallet
@@ -91,7 +89,7 @@ function Navbar() {
                                             switchToActiveChain={true}
                                         >
                                         </StyledWeb3Button>)}
-                            </NavItemBtn>
+                            </NavItem>
                         </NavMenu>
                     </NavbarContainer>
                 </Nav>

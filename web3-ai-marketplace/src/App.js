@@ -2,12 +2,13 @@ import React from 'react';
 import { BrowserRouter as Router, Route, Routes } from 'react-router-dom'
 import GlobalStyles from './globalStyles'
 import { Navbar, Footer } from './components';
-import Home from './pages/HomePage/Home';
+import Home from './pages/HomePage';
 import { ThirdwebProvider } from '@thirdweb-dev/react';
-import Market from './pages/Market';
+// import Market from './pages/Market';
 import ContractInfo from './pages/ContractInfo/ContractInfo';
 import Dashboard from './pages/Dashbard/Dashboard';
 import { GlobalContextProvider } from './context';
+import Market from './pages/Market/Market';
 
 const phronAI = {
   // Required information for connecting to the network
@@ -37,7 +38,7 @@ function App() {
           <Navbar />
           <Routes>
             <Route path='/' element={<Home />} />
-            <Route path='/market' element={<Market />} />
+            <Route path='/market' element={<Market/>} />
             <Route path='/market/:contract_id' element={<ContractInfo />} />
             <Route path='/dashboard' element={<Dashboard />} />
           </Routes>

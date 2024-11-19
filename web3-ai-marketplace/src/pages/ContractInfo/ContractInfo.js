@@ -39,7 +39,7 @@ const ContractInfo = () => {
 
   return (
     <Box sx={{
-      flexGrow: 1, background: '#101522', padding: {
+      flexGrow: 1, background: 'white', padding: {
         xs: '20px', // Height for extra small screens
         sm: '40px', // Height for small screens
         md: '50px', // Height for medium screens
@@ -62,7 +62,7 @@ const ContractInfo = () => {
                 <div style={{ fontSize: 'clamp(30px, 5vw, 30px)' }}>{isLoading ? "isLoading" : detail.name}</div>
               </ContractInfoFeature>
               <ContractInfoFeature>
-                < div style={{ fontSize: 'clamp(35px, 5vw, 50px)' }}>${styledBigInt(AIContractInfo.price)}</div>
+                < div style={{ fontSize: 'clamp(35px, 5vw, 50px)' }}>{styledBigInt(AIContractInfo.price)} ETH</div>
                 <div>
                   <Rating name="read-only" value={4} readOnly size='large' sx={{
                     '& .MuiRating-iconEmpty': {

@@ -29,9 +29,8 @@ const GlobalStyles = createGlobalStyle`
 export const Container = styled.div`
   z-index: 1;
   width: 100%;
-  max-width: 1300px;
-  margin-right: auto;
-  margin-left: auto;
+  margin-right: 0px;
+  margin-left: 0px;
   padding-right: 30px;
   padding-left: 30px;
   @media screen and (max-width: 991px) {
@@ -41,40 +40,32 @@ export const Container = styled.div`
 `;
 
 export const Button = styled.button`
-  border-radius: 4px;
-  background: ${({ primary }) => (primary ? '#4B59F7' : '#0467FB')};
-  white-space: nowrap;
-  padding: ${({ big }) => (big ? '12px 64px' : '10px 20px')};
-  color: #fff;
-  font-size: ${({ fontbig }) => (fontbig ? '20px' : '16px')};
-  outline: none;
-  border: none;
-  cursor: pointer;
-  &:hover {
-    transition: all 0.3s ease-out;
-    background: #fff;
-    background-color: ${({ primary }) => (primary ? '#0467FB' : '#4B59F7')};
-  }
-  @media screen and (max-width: 960px) {
-    width: 100%;
-  }
-`; 
-
+    background-color: #713FC0 !important; /* Default background color */
+    color: white !important; /* Text color */
+    border: none; /* Remove border */
+    padding-left : 20px;
+    padding-right : 20px;
+    border-radius: 50px !important; /* Rounded corners */
+    transition: background-color 0.3s !important; /* Smooth transition */
+    height : 40px;
+    font-weight : bold;
+    font-size : 1rem;
+    cursor : pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3) !important;
+    &:hover {
+        background-color: #200934 !important; /* Change background color on hover */
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4) !important;
+    }
+`;
 export const CustomFormStyle = {
-  backgroundColor: '#2C2F33',
-  borderRadius: '8px',
+  backgroundColor: '#A497F3',
   '& .MuiInputLabel-root': {
-  color: '#bbb', // Label color
+    color: '#bbb', // Label color
   },
   '& .MuiOutlinedInput-root': {
-  '& fieldset': {
-      borderColor: '#fff', // Default border color
-  },
-  '&:hover fieldset': {
-      borderColor: '#00bcd4', // Hover border color
-  },
+  
   '&.Mui-focused fieldset': {
-      borderColor: '#00bcd4', // Focused border color
+      borderColor: '#7766E0', // Focused border color
   },
   },
   '& .MuiSelect-icon': {
