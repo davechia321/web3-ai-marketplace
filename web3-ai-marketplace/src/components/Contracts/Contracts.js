@@ -18,7 +18,7 @@ const Contracts = () => {
         <TopContractsWrapper>
           <Grid sx={{ width: '80%' }} container spacing={{ xs: 2, md: 3 }}>
             {AIContracts.map((item, index) => (
-              <Grid key={index} size={{ xs: 5, sm: 5, md: 4, lg: 3, xl: 2 }}>
+              <Grid key={index} size={{ xs: 12, sm: 12, md: 6, lg: 3, xl: 3 }}>
                 <motion.div
                   key={index}
                   initial={{ opacity: 0, y: 20 }}

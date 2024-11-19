@@ -2,13 +2,13 @@ import { Link } from 'react-router-dom';
 import styled from 'styled-components';
 
 export const TopContractsSection = styled.div`
-    color: #fff;
-    padding: 50px 50px;
-    background: ${({lightBg}) => (lightBg ? '#fff' : '#101522')};
+    color: black;
+    background: white;
   
 `;
 
 export const TopContractsWrapper = styled.div`
+  padding-top : 30px;
   display: flex;
   flex-direction: column;
   align-items: center;

@@ -4,11 +4,8 @@ import styled from 'styled-components';
 export const ContractCardInfo = styled.div`
   display: flex;
   flex-direction: column;
-  height: 330px;
   padding: 24px;
-  align-items: center;
-  border-radius : 20px;
-  border : 2px solid white;
+  align-items: left;
     cursor : pointer;
 
   &:hover {
@@ -26,9 +23,10 @@ export const ContractCardName = styled.h3`
   font-size: 20px;
 `;
 export const ContractCardDescription = styled.div`
+  margin-top : 20px;
   font-size: 14px;
   width : 100%;
-  margin-bottom: 24px;
+  margin-bottom : 20px
 `;
 
 export const ContractCardFeatures = styled.ul`
@@ -41,13 +39,21 @@ export const ContractCardFeatures = styled.ul`
 `;
 
 export const ContractCardFeature = styled.li`
+  display: flex; /* Enable flexbox */
+  width : 100%;
+  justify-content: space-between; /* Space between the children */
+  align-items: center;
+  margin-bottom : 10px;
 `;
 export const Img = styled.img`
   padding-right: 0;
   width : 100%;
-  height : 100px;
+  height : auto;
   border: 0;
   max-width: 100%;
   vertical-align: middle;
   display: inline-block;
+`;
+export const Span = styled.span`
+  color : #713FC0;
 `;

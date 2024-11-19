@@ -38,7 +38,6 @@ export const ContractInfoFeatures = styled.ul`
   display: flex;
   flex-direction: column;
   align-items: center;
-  color: #a9b3c1;
 `;
 
 export const ContractInfoFeature = styled.li`

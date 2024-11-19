@@ -1,7 +1,7 @@
 import styled from 'styled-components';
 import { Container } from '../../globalStyles'
 export const MarketHeaderNav = styled.nav`
-    background: #101522;
+    background: white;
     display: flex;
     justify-content: center;
     align-items: center;
