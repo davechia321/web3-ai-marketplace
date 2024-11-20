@@ -1,5 +1,5 @@
 import styled from 'styled-components';
-import { Container } from '../../globalStyles'
+import { Container } from '../../../../globalStyles'
 export const MarketHeaderNav = styled.nav`
     background: white;
     display: flex;

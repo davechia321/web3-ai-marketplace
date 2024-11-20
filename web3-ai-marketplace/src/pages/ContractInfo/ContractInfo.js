@@ -1,11 +1,10 @@
-import React, { useEffect, useMemo, useState } from 'react';
-import { ImageSlider } from '../../components';
+import React, { useMemo, useState } from 'react';
+import { ImageSlider } from './components';
 import { useParams } from 'react-router-dom';
-import axios from 'axios';
 import Box from '@mui/material/Box';
 import Grid from '@mui/material/Grid2';
 import { ContractInfoFeature, ContractInfoFeatures } from './ContractInfo.elements';
-import { FormControl, InputLabel, MenuItem, Rating, Select, TextField } from '@mui/material';
+import { Rating, TextField } from '@mui/material';
 import { Button, CustomFormStyle } from '../../globalStyles';
 import { motion } from 'framer-motion';
 import AIImage1 from '../../images/ai1.webp';

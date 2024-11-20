@@ -1,9 +1,6 @@
 import React from 'react';
 import { Slide } from 'react-slideshow-image';
 import 'react-slideshow-image/dist/styles.css';
-import { IamgeDiv } from './ImageSlider.elements';
-import { HamburgerIcon } from '../Navbar/Navbar.elements';
-import Grid from '@mui/material/Grid2';
 import { Box } from '@mui/material';
 const ImageSlider = ({images}) => {
     return (
@@ -12,10 +9,6 @@ const ImageSlider = ({images}) => {
                 
                 {
                     images.map((item) => (
-                        // <IamgeDiv>
-                        //     <div style={{ 'backgroundImage': `url(${item})` }}>
-                        //     </div>
-                        // </IamgeDiv>
                         <Box
                             sx={{
                                 height: {

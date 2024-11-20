@@ -4,7 +4,7 @@ import {
     MarketHeaderContainer,
 } from './MarketHeader.elements'
 import { IconContext } from 'react-icons/lib'
-import CustomSelect from '../CustomSelect';
+import CustomSelect from '../../../../components/CustomSelect';
 
 const sortData = {
     head: "Sort by",
