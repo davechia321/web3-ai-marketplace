@@ -4,7 +4,7 @@ import { DashboardLayout } from '@toolpad/core/DashboardLayout';
 import { useDemoRouter } from '@toolpad/core/internal';
 import { Button, ModalStyle } from '../../globalStyles';
 import { useEffect, useMemo, useState } from 'react';
-import { ContractContent, DashboardContract } from '../../components';
+import { ContractContent, DashboardContract } from './components';
 import { Modal } from '@mui/material';
 import useMarketplaceContract from '../../hooks/useMarketplaceContract';
 import { styledString } from '../../utils';

@@ -3,13 +3,13 @@ import Box from '@mui/material/Box';
 import Grid from '@mui/material/Grid2';
 import { ContractInfoFeature, ContractInfoFeatures, ModalStyle, VisuallyHiddenInput } from './DashboardContract.elements';
 import { TextField } from '@mui/material';
-import { CustomFormStyle } from '../../globalStyles';
+import { CustomFormStyle } from '../../../../globalStyles';
 import Button from '@mui/material/Button';
 import { motion } from 'framer-motion';
-import { AIOracleContract, marketplaceContract } from '../../blockchain';
+import { AIOracleContract, marketplaceContract } from '../../../../blockchain';
 import { useSigner } from '@thirdweb-dev/react';
 import { ethers } from 'ethers';
-import useMarketplaceContract from '../../hooks/useMarketplaceContract';
+import useMarketplaceContract from '../../../../hooks/useMarketplaceContract';
 const DashboardContract = ({ onClose }) => {
   const signer = useSigner();
   const { updateAIContracts } = useMarketplaceContract();

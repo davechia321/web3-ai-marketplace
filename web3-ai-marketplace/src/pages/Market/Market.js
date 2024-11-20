@@ -1,6 +1,6 @@
 import React from 'react';
-import { Contracts, MarketHeader } from '../../components';
-
+import { Contracts} from '../../components';
+import {MarketHeader} from './components';
 const Market = () => {
   const handleStateChange = () => { };
   return (

@@ -1,13 +1,13 @@
 import Box from '@mui/material/Box';
 import Typography from '@mui/material/Typography';
-import { Button, CustomFormStyle, ModalStyle } from '../globalStyles';
+import { Button, CustomFormStyle, ModalStyle } from '../../../globalStyles';
 import { Accordion, AccordionDetails, AccordionSummary, Modal, TextField } from '@mui/material';
 import { ArrowDropDown, Edit } from '@mui/icons-material';
 import { useMemo, useState } from 'react';
 import Grid from '@mui/material/Grid2';
-import ContractCard from './ContractCard/ContractCard';
-import useMarketplaceContract from '../hooks/useMarketplaceContract';
-import useAIContract from '../hooks/useAIContract';
+import ContractCard from '../../../components/ContractCard/ContractCard';
+import useMarketplaceContract from '../../../hooks/useMarketplaceContract';
+import useAIContract from '../../../hooks/useAIContract';
 import { useAddress } from '@thirdweb-dev/react';
 const ContractContent = ({ pathname }) => {
   const address = useAddress();
